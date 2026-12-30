@@ -1,0 +1,19 @@
+# Local credentials and settings
+.env
+.env.*
+*.pem
+*.key
+
+# Default download folder and README examples
+/developerhub-export/
+/opswat-docs/
+/opswat-docs-*/
+export-summary.json
+manifest.jsonl
+errors.jsonl
+
+# Local Python and macOS files
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
